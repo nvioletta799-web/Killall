@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "killaurasoft",
+  "version": "1.0.0",
+  "name": "KillAuraSoft",
+  "description": "KillAura + AutoTotem + ESP + AntiBot for 1.21.11",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.killaurasoft.KillAuraSoft"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
